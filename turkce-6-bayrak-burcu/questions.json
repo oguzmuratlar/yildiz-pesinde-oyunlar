@@ -1956,7 +1956,7 @@
   "group": "yazim",
   "rank": 3,
   "text": "Yazımlarına göre ayır.",
-  "explanation": "Doğrusu: Hakk’a, hâlleri, şelale, Tekâlifimilliye, resmigeçit, Posof’ta.",
+  "explanation": "Doğrusu: Hakk’a, şelale, Tekâlifimilliye, resmigeçit, Posof’ta.",
   "bins": [
    "Doğru yazılmış",
    "Yanlış yazılmış"
@@ -1964,10 +1964,6 @@
   "items": [
    {
     "text": "Hakk’a",
-    "bin": 0
-   },
-   {
-    "text": "hâlleri",
     "bin": 0
    },
    {
@@ -1987,7 +1983,7 @@
     "bin": 1
    }
   ],
-  "correctAnswer": "Doğru yazılmış: Hakk’a, hâlleri, şelale | Yanlış yazılmış: Tekalif-i Milliye, resmi geçit, Posofda"
+  "correctAnswer": "Doğru yazılmış: Hakk’a, şelale | Yanlış yazılmış: Tekalif-i Milliye, resmi geçit, Posofda"
  },
  {
   "questionId": "tr6-t2-bb-v1-q075",
@@ -2237,28 +2233,6 @@
   "correctAnswer": "Özetleme"
  },
  {
-  "questionId": "tr6-t2-bb-v1-q084",
-  "grade": 6,
-  "subject": "Türkçe",
-  "unit": "2. Tema: Bağımsızlık Yolu",
-  "topic": "Millî bayramlar",
-  "outcome": "Metnin yüzey anlamını belirleyebilme.",
-  "sourceRef": "MEB Türkçe 6. Sınıf Ders Kitabı 1. Kitap, 2. Tema “Bağımsızlık Yolu”, s. 107",
-  "difficulty": "kolay",
-  "questionType": "ordering",
-  "group": "anlati",
-  "rank": 1,
-  "text": "Millî bayramlarımızı yıl içindeki sırasına göre diz.",
-  "explanation": "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı, 19 Mayıs Gençlik ve Spor Bayramı, 30 Ağustos Zafer Bayramı, 29 Ekim Cumhuriyet Bayramı.",
-  "items": [
-   "23 Nisan",
-   "19 Mayıs",
-   "30 Ağustos",
-   "29 Ekim"
-  ],
-  "correctAnswer": "23 Nisan → 19 Mayıs → 30 Ağustos → 29 Ekim"
- },
- {
   "questionId": "tr6-t2-bb-v1-q085",
   "grade": 6,
   "subject": "Türkçe",
@@ -2436,28 +2410,6 @@
    "Vatan sevgisi yalnızca güzel sözler söyleyerek gösterilir."
   ],
   "correctAnswer": "Herkes işini en iyi şekilde yaparak vatanına hizmet eder."
- },
- {
-  "questionId": "tr6-t2-bb-v1-q093",
-  "grade": 6,
-  "subject": "Türkçe",
-  "unit": "2. Tema: Bağımsızlık Yolu",
-  "topic": "Tarih sırası",
-  "outcome": "Metnin yüzey anlamını belirleyebilme.",
-  "sourceRef": "MEB Türkçe 6. Sınıf Ders Kitabı 1. Kitap, 2. Tema “Bağımsızlık Yolu”, s. 100",
-  "difficulty": "zor",
-  "questionType": "ordering",
-  "group": "anlati",
-  "rank": 3,
-  "text": "Olayları tarih sırasına göre diz.",
-  "explanation": "Malazgirt (1071), Sakarya (1921), Büyük Taarruz (1922), Cumhuriyet’in ilanı (1923).",
-  "items": [
-   "Malazgirt Zaferi",
-   "Sakarya Meydan Muharebesi",
-   "Büyük Taarruz",
-   "Cumhuriyet’in ilanı"
-  ],
-  "correctAnswer": "Malazgirt Zaferi → Sakarya Meydan Muharebesi → Büyük Taarruz → Cumhuriyet’in ilanı"
  },
  {
   "questionId": "tr6-t2-bb-v1-q094",

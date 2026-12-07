@@ -10,7 +10,7 @@
 | Ekran yönü | Dikey |
 | Oyun türü | Karma görev: eşleştirme, test, doğru/yanlış, metinli soru. 10 görev, kolaydan zora (3 kolay · 4 orta · 3 zor); deste kurulurken eşleştirme ve doğru/yanlış görevlerine öncelik verilir; süre sınırı yok |
 | Yıldız | 0–4 doğru 0★ · 5–6 1★ · 7–8 2★ · 9–10 3★ |
-| Soru havuzu | 105 görev (67 test, 23 doğru/yanlış, 15 eşleştirme), index.html içine gömülüdür |
+| Soru havuzu | 97 görev (63 test, 22 doğru/yanlış, 12 eşleştirme), index.html içine gömülüdür |
 
 ## Oyun
 

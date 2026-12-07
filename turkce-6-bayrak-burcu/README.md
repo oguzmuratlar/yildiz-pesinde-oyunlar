@@ -10,7 +10,7 @@
 | Ekran yönü | Dikey |
 | Oyun türü | Karma görev: sepetlere ayırma (sınıflandırma), sıralama, test, metinli soru. 10 görev, kolaydan zora (3 kolay · 4 orta · 3 zor); deste kurulurken ayırma ve sıralama görevlerine öncelik verilir; süre sınırı yok |
 | Yıldız | 0–4 doğru 0★ · 5–6 1★ · 7–8 2★ · 9–10 3★ |
-| Soru havuzu | 101 görev (74 test, 18 ayırma, 9 sıralama), index.html içine gömülüdür |
+| Soru havuzu | 99 görev (74 test, 18 ayırma, 7 sıralama), index.html içine gömülüdür |
 
 ## Oyun
 
