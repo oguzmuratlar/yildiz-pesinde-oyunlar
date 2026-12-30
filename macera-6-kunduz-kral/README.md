@@ -11,7 +11,7 @@
 | Oyun türü | Macera canavarı (bölüm sonu karma tekrar) |
 | Soru sayısı | 12 — her ünite/temadan 2 (Fen 4, Matematik 4, Türkçe 4); 4 kolay → 4 orta → 4 zor; art arda aynı ders gelmez |
 | Yıldız | 10–12 doğru 3★ (canavar yenilir) · 8–9 2★ · 6–7 1★ · 0–5 0★ |
-| Havuz | 120 görev |
+| Havuz | 119 görev |
 | Katalog | “Macera oyunu” işaretli, ders “Karışık” |
 
 ## Mekanik
@@ -24,7 +24,7 @@ Kunduz Kral nehri 10 kütüklük bir barajla kesmiş; kütükler canavarın ön�
 ## Görev türleri
 | Tür | Mekanik | Adet |
 |---|---|---|
-| choice | 3 seçenekten birini seç (şekil veya metin olabilir) | 82 |
+| choice | 3 seçenekten birini seç (şekil veya metin olabilir) | 81 |
 | num | Rakam kadranlarını ▲▼ ile ayarla | 17 |
 | tf | Doğru / Yanlış | 6 |
 | sort2 | Kartı seç, iki kutudan birine koy | 6 |
@@ -41,7 +41,7 @@ Her destede en az 4 farklı tür bulunur; seçmeli görev sayısı sınırlanır
 | Mat T5 Geometrik Şekiller | 20 | Bütünler açılar, Dörtgenin iç açıları, Dörtgenler, Düzgün çokgen, Dış ters açılar, Köşegenler, Paralelkenar, Yöndeş açılar, Çokgenin dış açıları, Çokgenin iç açıları, Üçgenin dış açısı, Üçgenin iç açıları |
 | Mat T6 İşlemlerle Cebirsel Düşünme ve Değişimler | 20 | Akış şeması, Algoritma, Cebirsel ifade, Değişken, Döngü, Katsayı, Problem, Sabit terim, Örüntü, Örüntü kuralı, Örüntüde terim, İfadenin değeri |
 | Türkçe T4 İletişim ve Sosyal İlişkiler | 20 | Atasözü, Bağlantı ifadesi, Beden dili, Ben dili, Ben dili ve sen dili, Deyim, Düzeltme işareti, Empati, Geçiş ifadesi, Hikâye yapısı, Kalıp ifade, Kalıp ifadeler, Kişileştirme, Metnin amacı, Ses olayı, Soru işareti, Yazım, Önemli bilgi |
-| Türkçe T5 Bilim ve Teknoloji | 20 | Açık anlatım, Benzetme, Biyomimetik, Deyim, Eğik çizgi, Kelime anlamı, Kişileştirme, Kısa çizgi, Kısaltma, Kısaltmalara gelen ekler, Olay sırası, Tanık gösterme, Tanımlama, Uzay teknolojisi, Yapay zekâ, Çıkarım, Önemli bilgi, Özne-yüklem uyumu |
+| Türkçe T5 Bilim ve Teknoloji | 19 | Açık anlatım, Benzetme, Biyomimetik, Deyim, Eğik çizgi, Kelime anlamı, Kişileştirme, Kısa çizgi, Kısaltma, Kısaltmalara gelen ekler, Olay sırası, Tanık gösterme, Tanımlama, Uzay teknolojisi, Yapay zekâ, Çıkarım, Önemli bilgi, Özne-yüklem uyumu |
 
 Sorular oyunlarda kullanılanların kopyası değildir; aynı kazanımlara göre yeniden yazılmıştır. Paragraflar özgündür ve soruda verilir.
 

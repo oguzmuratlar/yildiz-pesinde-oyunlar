@@ -11,7 +11,7 @@
 | Oyun türü | Milyoner formatı: 10 soru, kolaydan zora (3 kolay · 4 orta · 3 zor), 3 joker; yanlışta veya süre dolunca biter |
 | Süre | Kolay 45 sn · Orta 60 sn · Zor 75 sn |
 | Yıldız | 0–2 doğru 0★ · 3–5 1★ · 6–8 2★ · 9–10 3★ |
-| Soru havuzu | 114 soru (questions.json), index.html içine gömülüdür |
+| Soru havuzu | 113 soru (questions.json), index.html içine gömülüdür |
 
 ## Soru havuzu
 

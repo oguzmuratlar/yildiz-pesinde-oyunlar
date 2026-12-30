@@ -10,7 +10,7 @@
 | Ekran yönü | Dikey |
 | Oyun türü | Lingo tarzı kelime tahmini (karakter yok). Giriş: kapalı monitörün güç ışığı yanar, ekranın ortasında yatay bir ışın açılır, görüntü ışından dikey olarak büyüyüp EKG ekranına dönüşür. Üstte akan EKG çizgisi ve nabız (BPM) göstergesi vardır. Öğrenci ipucunu okur; ilk harfi verilen kelimeyi ekrandaki Türkçe klavyeyle (ya da fiziksel klavyeyle) yazıp ✓ ile gönderir. Harfler sırayla dönerek renklenir: yeşil = harf yerinde, sarı = kelimede var ama yeri farklı, gri = kelimede yok; klavye tuşları da renk alır. Daha önce yerinde bulunan harfler sonraki satırda soluk ipucu olarak görünür. 3. denemede de bulunamazsa bir "bonus harf" açılır. 5 deneme hakkı vardır; bulunamazsa doğru kelime beyaz satırla açılır. Erken bulana daha çok kalp puanı verilir (1. deneme 100 … 5. deneme 20); doğru kelimede EKG parlar, nabız yükselir. Çıkış: ekran yatay çizgiye, sonra noktaya çöker; karanlıkta "SAĞLIKLI KAL ♥" yazısı belirip söner. Test ve doğru/yanlış sorusu yoktur. 10 kelime, kolaydan zora (3 kolay · 4 orta · 3 zor); süre sınırı yok |
 | Yıldız | 0–4 doğru 0★ · 5–6 1★ · 7–8 2★ · 9–10 3★ (kalp puanı yalnızca oyun içi eğlence içindir) |
-| Soru havuzu | 108 kelime (4–10 harf), index.html içine gömülüdür |
+| Soru havuzu | 105 kelime (4–10 harf), index.html içine gömülüdür |
 
 ## Güncelleme (23 Kasım 2026, 1.0.0 yerinde): süre sayacı
 - Her kelimeye **30 saniye** verilir; tahmin tablosunun üstünde süre çubuğu, kalan saniye ve o an kazanılacak kalp görünür. Çubuk yarıda sarıya, son 6 saniyede kırmızıya döner; son 5 saniyede hafif tık sesi.
@@ -25,7 +25,7 @@ Metin soruları (31 soru) önce "okuma ekranı"nda açılır: ipucu ve metin bü
 
 | Grup | İçerik |
 |---|---|
-| soz | Kelimelerin sözlük anlamları: vadi, yamaç, rota, dürbün, baton, iskelet, kargaşa, efsane, enerji, protein, alerji, obezite, cepken, kolbaşı, üzengi… |
+| soz | Kelimelerin sözlük anlamları: vadi, yamaç, rota, dürbün, baton, iskelet, kargaşa, efsane, enerji, protein, alerji, obezite, cepken, üzengi… |
 | kavram | Eş ve zıt anlam (deneyim–tecrübe, zararlı–faydalı…), yabancı kelimelerin Türkçe karşılıkları (aktivite → etkinlik, kontrol → denetleme, online → çevrimiçi…), deyim ve atasözü |
 | dil | Düşünceyi geliştirme yolları (tanımlama, benzetme, örnekleme), karşılaştırma ve örnek bildiren ifadeler, niteleyen ve ismin yerini tutan kelimeler, metin türleri, hazırlıklı konuşma, önemli bilgi, ana fikir, kanıt |
 | yazim | Noktalama işaretleri (nokta, virgül, soru, ünlem, tırnak, kesme, ayraç), büyük harfler (bulvar, mahalle, iş yeri adları, cümle başı), sayıların yazımı |

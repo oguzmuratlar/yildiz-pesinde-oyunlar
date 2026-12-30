@@ -10,7 +10,7 @@
 | Ekran yönü | Dikey |
 | Oyun türü | Boşluk doldurma: 12 telgraf cümlesi, kolaydan zora (4 kolay · 4 orta · 4 zor); süre sınırı yok, her cümlede tek deneme |
 | Yıldız | 0–5 doğru 0★ · 6–8 1★ · 9–10 2★ · 11–12 3★ |
-| Soru havuzu | 108 cümle (questions.json), index.html içine gömülüdür |
+| Soru havuzu | 94 cümle (questions.json), index.html içine gömülüdür |
 
 ## Oyun
 
@@ -20,7 +20,7 @@ Ek boşluklarında (ör. “1923’___”) taşlar “-te” biçiminde gösteri
 
 ## Soru havuzu
 
-6 grup × 3 zorluk × 6 cümle:
+6 grup × 3 zorluk × 2–6 cümle:
 
 | Grup | İçerik |
 |---|---|

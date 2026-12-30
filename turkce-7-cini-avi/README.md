@@ -10,7 +10,7 @@
 | Ekran yönü | Dikey |
 | Oyun türü | Kelime avı (bulmaca tablosu), İznik çinisi görünümünde, karakter yok. Giriş: Ekranın dört yanından dönerek uçan çini karolar merkezden dışa doğru yerine oturup bir mozaik pano oluşturur, ortada "Çini Avı" kartuşu belirir. Ardından karolar çapraz bir dalga hâlinde dönüp kaybolur ve oyun tahtası görünür. Her panoda 3 ipucu ve 8×8–10×10 harf tablosu vardır. Öğrenci kelimenin ilk harfinden son harfine düz bir çizgide parmağını sürükler; sürüklemek yerine ilk ve son harfe ayrı ayrı da dokunabilir. Bulunan kelime kendi renginde (lacivert, turkuaz, mercan) boyanır. Yön zorluğa göre değişir: kolay panolarda sağa/aşağı, orta panolarda çapraz da, zor panolarda ters yönler de vardır. Her panoda 3 hatalı seçim hakkı vardır (lale simgeleri). 🔍 ile bir kelimenin ilk harfi parlatılır (−20 puan); "🏳️ Bulamadım" panoyu bitirir. Pano ancak 3 kelimenin üçü bulunursa doğru sayılır. Bulunamayan kelimeler sonunda kırmızıyla gösterilir. Puan: kelime başına 30, hatasız pano için +30. Çıkış: karolar dalga hâlinde dönerek ekranı yeniden kaplar, sonra alttan başlayarak dönerek aşağı düşer ve arkadaki sonuç ekranı açılır. Test ve doğru/yanlış sorusu yoktur. 10 pano, kolaydan zora (3 kolay · 4 orta · 3 zor); süre sınırı yok |
 | Yıldız | 0–4 doğru 0★ · 5–6 1★ · 7–8 2★ · 9–10 3★ (lale puanı yalnızca oyun içi eğlence içindir) |
-| Soru havuzu | 103 pano (her biri 3 kelime), index.html içine gömülüdür; tablo her oynayışta yeniden ve rastgele dizilir |
+| Soru havuzu | 96 pano (her biri 3 kelime), index.html içine gömülüdür; tablo her oynayışta yeniden ve rastgele dizilir |
 
 ## Yeni biçim
 Önerilen yedi biçimin (Pasaparola, Kelimelik, Tinder, Lingo, Çarkıfelek, Reels, Wordle) yedisi de önceki oyunlarda kullanıldığı için bu oyunda yeni bir biçim olarak kelime avı kullanıldı. Klavye, çark ya da kart kaydırma yoktur. Etkileşim, tabloda çizgi çekmektir.
@@ -22,7 +22,7 @@ Metinli panolar (15 pano) önce okuma kartında açılır. "METNİ OKUDUM, AVA B
 
 | Grup | İçerik |
 |---|---|
-| soz | Yetim, eskici, güverte, avlu, nasihat, peltek, kösele, vinç, kelam, akıbet, rıhtım, yeğlemek, fend, hacil, zâyi, nasır |
+| soz | Yetim, eskici, güverte, avlu, nasihat, peltek, kösele, vinç, kelam, akıbet, rıhtım, yeğlemek, zâyi, nasır |
 | deyim | "Hayır" deyim ve kalıp sözleri (hayra alamet, hayır işlemek, hayır sahibi, hayra yormak, hayrola, hayır görmemek, hayır kalmamak, hayırla yâd etmek); nezaket kalıpları (lütfen, rica ederim, özür dilerim); atasözü ve şiirden kalıp sözler |
 | dil | Pekiştirmeli kelimeler (tertemiz, dosdoğru, apaçık, sımsıcak, kapkara, sapsarı, büsbütün); yargının gerçekleşme zamanı (geçmiş, gelecek, şimdiki, geniş); kısa çizgi, eğik çizgi, ayraç içinde ünlem; ikna teknikleri (otorite, kıtlık, uzlaşma) |
 | iletisim | Nezaket, görgü, empati, selam, mimik, jest, beden dili, mizah, sanal zorbalık, koşulsuz sevgi, güven, saygı, dinleme |

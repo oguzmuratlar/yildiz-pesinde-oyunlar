@@ -23,8 +23,8 @@ Metinli bulmacalar (18 bulmaca) önce okuma kartında açılır. "METNİ OKUDUM,
 | Grup | Bulmaca | İçerik |
 |---|---|---|
 | soz | 21 | Kilim, peşkir, sedir, tezgâh, desen, belde, gergef, ilmek, hayalbaz, meddah, ahenk, ihtişam, doğaçlama, taşlama, şadırvan, tezhip, esrarengiz, matbu, cemaat |
-| el | 21 | Ebru, çini, hat, oya, halı, İznik, Kütahya, Sinan, cami, tekne, yün, Pazırık, kök boya, Nallıhan, minyatür, Milas, ıstar, boyalık, dehliz, kurşun, Selimiye, kızılçam, sumak |
-| sahne | 21 | Karagöz, Hacivat, kukla, ortaoyunu, Kavuklu, Pişekâr, yardak, kıssahan, tekerleme, seyirlik köy oyunları; ney, bağlama, davul, tef, kemençe, kanun, zurna, kudüm |
+| el | 21 | Kolay: hat, oya, halı, çini, İznik, Sinan, cami, tekne, yün. Orta: çömlek, bakır, mermer, mozaik, heykel, kemer, köprü, testi, semaver, ibrik, çeşme, saray, türbe, çeyiz. Zor: telkâri, kakma, sedef, bedesten, külliye, kervan, vitray, keçe, nakkaş, tuğra, kitabe, sarnıç, kerpiç, mihrap |
+| sahne | 21 | Karagöz, Hacivat, kukla, ortaoyunu, Kavuklu, Pişekâr, yardak; bağlama, davul, tef, kemençe, kanun. Zor: ney, perde, dekor, kostüm, suflör, replik, tulum, kaval, darbuka, pantomim, mehter, komedi, beste, nota |
 | dil | 21 | Zıtlık işlevli söz varlıkları (rağmen, yalnız, meğerse, oysaki, gelgelelim, zıddına); teşhis; örneklendirme, tanık gösterme, sayısal veri; tartışma paragrafı; problem-çözüm (sorun, çare, öneri, ikilem); kısa çizgi, noktalı virgül, yay ayraç |
 | metin | 18 | Özet metinlerde önemli bilgi ve çıkarım |
 
@@ -32,7 +32,7 @@ Her oyunda her gruptan 2 bulmaca gelir. Bir oyunda aynı kelime mümkün olduğu
 
 Yanlış-cevap kaydı: studentAnswer içinde çözülen ve çözülemeyen kelimeler, kelime kelime bütün hatalı denemeler, "Bulamadım" seçimi ve açılan harf sayısı yer alır. correctAnswer, numara ve yönleriyle bütün kelimelerdir (ör. "1→ KİLİM, 2↓ SEDİR").
 
-Kaynak: MEB Türkçe 7. Sınıf Ders Kitabı 2. Kitap, 4. Tema (s. 10–63).
+Kaynak: MEB Türkçe 7. Sınıf Ders Kitabı 2. Kitap, 4. Tema (s. 10–63). `tr7t4-el-22`…`35` ve `tr7t4-sahne-22`…`28` özgün sorulardır; kitap metnini okumuş olmayı gerektirmez.
 - Uygulamadan oyuna mesaj: `window.YildizPesindeGame.receiveMessage(json)`
 - En düşük WebView: iOS 15.4, Android System WebView 98
 - Harici ağ isteği, analitik veya reklam yoktur (Content-Security-Policy ile kapatılmıştır).
